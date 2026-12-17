@@ -1,4 +1,7 @@
 2025:
+	cd AOC_2026/tests; dotnet watch test
+
+2025:
 	cd AOC_2025/tests; dotnet watch test
 
 2024:
